@@ -417,8 +417,11 @@ function Inventory_AdjustEvents4SmokeDetector()
     if ($scriptID != false) {
         $varIDs = [];
 
-        $catID = IPS_GetObjectIDByName('HmIP-SWSD', GetLocalConfig('Geräte-Typen'));
-        $objIDs = IPS_GetChildrenIDs($catID);
+        $objIDs = [];
+        foreach (['HmIP-SWSD', 'HmIP-SWSD-2'] as $type) {
+            $catID = IPS_GetObjectIDByName($type, GetLocalConfig('Geräte-Typen'));
+            $objIDs = array_merge($objIDs, IPS_GetChildrenIDs($catID));
+        }
         foreach ($objIDs as $objID) {
             $lnk = IPS_GetLink($objID);
             $objID = $lnk['TargetID'];
@@ -477,7 +480,11 @@ function Inventory_AdjustEvents4SmokeDetector()
     if ($scriptID != false) {
         $varIDs = [];
 
-        $catID = IPS_GetObjectIDByName('HmIP-SWSD', GetLocalConfig('Geräte-Typen'));
+        $objIDs = [];
+        foreach (['HmIP-SWSD', 'HmIP-SWSD-2'] as $type) {
+            $catID = IPS_GetObjectIDByName($type, GetLocalConfig('Geräte-Typen'));
+            $objIDs = array_merge($objIDs, IPS_GetChildrenIDs($catID));
+        }
         $objIDs = IPS_GetChildrenIDs($catID);
         foreach ($objIDs as $objID) {
             $lnk = IPS_GetLink($objID);
