@@ -1,66 +1,101 @@
 {
-	"version": 5,
-	"tstamp": 1763916408,
-	"files": [
-		{
-			"filename": "inventory-helper.php",
-			"location": "Geräte-Status",
-			"name": "Hilfsfunktionen für Inventory",
-			"requires": [ "GLOBAL_HELPER", "VARIABLE_HELPER", "Archive Control", "Räume", "Drinnen", "Draussen", "Räume", "Geräte-Status" ]
-		},
-		{
-			"filename": "maintain_events.php",
-			"location": "Geräte-Status",
-			"name": "Events anlegen/löschen",
-			"requires": [ "INVENTORY_HELPER" ]
-		},
-		{
-			"filename": "determine_status.php",
-			"location": "Geräte-Status",
-			"name": "Status ermitteln",
-			"requires": [ "INVENTORY_HELPER" ]
-		},
-		{
-			"filename": "report_battery-status.php",
-			"location": "Geräte-Status",
-			"name": "Batteriestatus melden",
-			"requires": [ "INVENTORY_HELPER", "NOTICE_RULE_SYSADM" ]
-		},
-		{
-			"filename": "report_valve-status.php",
-			"location": "Geräte-Status",
-			"name": "Ventilstatus melden",
-			"requires": [ "INVENTORY_HELPER", "NOTICE_RULE_SYSADM" ]
-		},
-		{
-			"filename": "update_rsssi.php",
-			"location": "Geräte-Status",
-			"name": "RSSSI aktualisieren",
-			"requires": [ "INVENTORY_HELPER" ]
-		},
-		{
-			"filename": "inventory-test.php",
-			"location": "Geräte-Status",
-			"name": "Test für Inventory",
-			"requires": [ "INVENTORY_HELPER" ]
-		},
-		{
-			"filename": "smoke-detector-alert.php",
-			"location": "Geräte-Status",
-			"name": "Rauchmelder-Auslösung melden",
-			"requires": [ "INVENTORY_HELPER", "NOTICE_RULE_ALERT" ]
-		},
-		{
-			"filename": "smoke-detector-ack.php",
-			"location": "Geräte-Status",
-			"name": "Rauchmelder-Auslösung quittieren",
-			"requires": [ "INVENTORY_HELPER", "NOTICE_RULE_ALERT" ]
-		},
-		{
-			"filename": "smoke-detector-state.php",
-			"location": "Geräte-Status",
-			"name": "Rauchmelder-Status melden",
-			"requires": [ "INVENTORY_HELPER", "NOTICE_RULE_WARNING" ]
-		}
-	]
+    "version": 6,
+    "tstamp": 1796568295,
+    "files": [
+        {
+            "filename": "inventory-helper.php",
+            "location": "Geräte-Status",
+            "name": "Hilfsfunktionen für Inventory",
+            "requires": [
+                "GLOBAL_HELPER",
+                "VARIABLE_HELPER",
+                "Räume",
+                "Drinnen",
+                "Draussen",
+                "Geräte-Status",
+                "Geräte-Typen",
+                "Archive Control"
+            ]
+        },
+        {
+            "filename": "maintain_events.php",
+            "location": "Geräte-Status",
+            "name": "Events anlegen/löschen",
+            "requires": [
+                "INVENTORY_HELPER"
+            ]
+        },
+        {
+            "filename": "determine_status.php",
+            "location": "Geräte-Status",
+            "name": "Status ermitteln",
+            "requires": [
+                "INVENTORY_HELPER"
+            ]
+        },
+        {
+            "filename": "report_battery-status.php",
+            "location": "Geräte-Status",
+            "name": "Batteriestatus melden",
+            "requires": [
+                "INVENTORY_HELPER",
+                "NOTICE_RULE_SYSADM"
+            ]
+        },
+        {
+            "filename": "report_valve-status.php",
+            "location": "Geräte-Status",
+            "name": "Ventilstatus melden",
+            "requires": [
+                "INVENTORY_HELPER",
+                "NOTICE_RULE_SYSADM"
+            ]
+        },
+        {
+            "filename": "update_rsssi.php",
+            "location": "Geräte-Status",
+            "name": "RSSSI aktualisieren",
+            "requires": [
+                "INVENTORY_HELPER"
+            ]
+        },
+        {
+            "filename": "inventory-test.php",
+            "location": "Geräte-Status",
+            "name": "Test für Inventory",
+            "requires": [
+                "INVENTORY_HELPER"
+            ]
+        },
+        {
+            "filename": "smoke-detector-alert.php",
+            "location": "Geräte-Status",
+            "name": "Rauchmelder-Auslösung melden",
+            "requires": [
+                "INVENTORY_HELPER",
+                "Geräte-Status",
+                "NOTICE_RULE_ALERT"
+            ]
+        },
+        {
+            "filename": "smoke-detector-ack.php",
+            "location": "Geräte-Status",
+            "name": "Rauchmelder-Auslösung quittieren",
+            "requires": [
+                "GLOBAL_HELPER",
+                "VARIABLE_HELPER",
+                "Geräte-Status",
+                "NOTICE_RULE_ALERT"
+            ]
+        },
+        {
+            "filename": "smoke-detector-state.php",
+            "location": "Geräte-Status",
+            "name": "Rauchmelder-Status melden",
+            "requires": [
+                "INVENTORY_HELPER",
+                "NOTICE_RULE_WARNING"
+            ]
+        }
+    ]
 }

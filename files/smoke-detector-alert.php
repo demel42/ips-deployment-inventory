@@ -25,6 +25,7 @@ $msg = '';
 if ($state) {
     $catID = GetLocalConfig('Geräte-Status');
     $varID = Variable_Create($catID, '', 'Rauchmelder ausgelöst', VARIABLETYPE_BOOLEAN, 'Local.JaNein', 0, 0);
+    SetValueBoolean($varID, true);
     Notice_TriggerRule(GetLocalConfig('NOTICE_RULE_ALERT'), $state, '', 'alert', []);
     $msg = ' => ausgelöst';
 }
